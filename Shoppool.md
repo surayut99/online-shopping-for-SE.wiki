@@ -5,7 +5,7 @@ Welcome to the online-shopping-for-SE wiki!
 ***
 
 
-**Product**> 
+****Product****
 
 - Personas 
 
@@ -33,7 +33,8 @@ Welcome to the online-shopping-for-SE wiki!
 ***
 
 
-**Process**
+****Process**** 
+
 - User Stories
 
    - As a user, I can search products by product’s name so that I can find the specific products that I want.
